@@ -1,0 +1,15 @@
+# Environment variables (API keys)
+.env
+secret_key.py
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# System files
+.DS_Store
+Thumbs.db
