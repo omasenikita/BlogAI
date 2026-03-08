@@ -1,5 +1,6 @@
 # ─────────────────────────────────────────────
 # app.py  —  BlogAI  |  Run: streamlit run app.py
+# Auther : Nikita Omase
 # ─────────────────────────────────────────────
 
 import streamlit as st
