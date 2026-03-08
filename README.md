@@ -85,7 +85,7 @@ streamlit run app.py
 ```toml
 HUGGINGFACE_API_KEY = "hf_xxxxxxxxxxxxxxxx"
 ```
-5. Click **Deploy** ✅
+5. Click **SEE LIVE**
    https://blogai-cshdrqm9z6kpqrb4sgqmud.streamlit.app/
 
 ---
