@@ -18,13 +18,13 @@ Enter your interests and profession — get tailored blog suggestions instantly.
 
 ## 🛠️ Tech Stack
 
-| Layer      | Technology                        |
-|------------|-----------------------------------|
-| Frontend   | Streamlit                         |
-| AI Model   | Llama 3.1 8B (Hugging Face)       |
-| Language   | Python 3.11+                      |
-| Config     | python-dotenv                     |
-| Tests      | pytest                            |
+| Layer      | Technology                                               |
+|------------|--------------------------------------------------------  |
+| Frontend   | Streamlit                                                |
+| AI Model   | meta-llama/Llama-3.1-8B-InstructB (Hugging Face)         |
+| Language   | Python 3.11+                                             |
+| Config     | python-dotenv                                            |
+
 
 ---
 
