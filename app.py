@@ -1,5 +1,5 @@
 # ─────────────────────────────────────────────
-# app.py  —  BlogAI  |  Run: streamlit run app.py
+# app.py  —  BlogAI  
 # Auther : Nikita Omase
 # ─────────────────────────────────────────────
 
