@@ -104,7 +104,7 @@ HUGGINGFACE_API_KEY = "hf_xxxxxxxxxxxxxxxx"
 
 ## 👤 Author
 
-**Your Name**  
+
 GitHub: https://github.com/omasenikita
 
 
